@@ -1,0 +1,8 @@
+EdgeGuard TinyML host run of simulation logic - EG-MT-2026-001
+(same mapping + model.h as sketch.ino; sensor inputs swept)
+temp=25.0C hum=55% vib=0.02g load=0.10 torque=25.5Nm rpm=1515 wear=0min failure=0.0000 ok | greenLED=ON redLED=OFF buzzer=OFF | normal, light load
+temp=28.0C hum=55% vib=0.05g load=0.30 torque=36.5Nm rpm=1445 wear=20min failure=0.0000 ok | greenLED=ON redLED=OFF buzzer=OFF | normal, medium load
+temp=30.0C hum=60% vib=0.15g load=0.55 torque=50.2Nm rpm=1358 wear=60min failure=0.0000 ok | greenLED=ON redLED=OFF buzzer=OFF | warm, load rising
+temp=34.0C hum=62% vib=0.45g load=0.80 torque=64.0Nm rpm=1270 wear=140min failure=0.0000 ok | greenLED=ON redLED=OFF buzzer=OFF | hot, vibration, heavy load
+temp=38.0C hum=65% vib=0.90g load=1.00 torque=75.0Nm rpm=1200 wear=240min failure=1.0000 ALERT | greenLED=OFF redLED=ON buzzer=ON(2000Hz) | fault: overheated, worn, overloaded
+temp=26.0C hum=52% vib=0.03g load=0.15 torque=28.2Nm rpm=1498 wear=240min failure=0.1578 ok | greenLED=ON redLED=OFF buzzer=OFF | load removed again

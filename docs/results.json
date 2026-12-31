@@ -1,0 +1,134 @@
+{
+  "signature": "EG-MT-2026-001",
+  "dataset": {
+    "name": "AI4I 2020 Predictive Maintenance Dataset",
+    "source": "UCI Machine Learning Repository",
+    "url": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+    "doi": "10.24432/C5HS5C",
+    "license": "CC BY 4.0",
+    "rows": 10000,
+    "failures": 339,
+    "failure_rate": 0.0339,
+    "csv_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+    "honest_note": "Synthetic public benchmark reflecting real industrial data; not logged real-machine data."
+  },
+  "features": [
+    "air_temp_k",
+    "process_temp_k",
+    "temp_diff_k",
+    "rpm",
+    "torque_nm",
+    "tool_wear_min",
+    "power_w",
+    "type_l",
+    "type_m",
+    "wear_x_torque"
+  ],
+  "split": "80/20 stratified, random_state=42; 5-fold CV on train part",
+  "models_compared": {
+    "hist_gradient_boosting": {
+      "cv_f1_mean": 0.8808,
+      "cv_f1_std": 0.0208,
+      "cv_accuracy_mean": 0.9925,
+      "test": {
+        "accuracy": 0.9935,
+        "precision": 0.9661,
+        "recall": 0.8382,
+        "f1": 0.8976,
+        "roc_auc": 0.975,
+        "confusion": {
+          "tn": 1930,
+          "fp": 2,
+          "fn": 11,
+          "tp": 57
+        },
+        "test_samples": 2000,
+        "test_failures": 68
+      }
+    },
+    "random_forest_300": {
+      "cv_f1_mean": 0.848,
+      "cv_f1_std": 0.0397,
+      "cv_accuracy_mean": 0.991,
+      "test": {
+        "accuracy": 0.991,
+        "precision": 0.963,
+        "recall": 0.7647,
+        "f1": 0.8525,
+        "roc_auc": 0.9724,
+        "confusion": {
+          "tn": 1930,
+          "fp": 2,
+          "fn": 16,
+          "tp": 52
+        },
+        "test_samples": 2000,
+        "test_failures": 68
+      }
+    },
+    "extra_trees_300": {
+      "cv_f1_mean": 0.7281,
+      "cv_f1_std": 0.0299,
+      "cv_accuracy_mean": 0.9854,
+      "test": {
+        "accuracy": 0.984,
+        "precision": 0.95,
+        "recall": 0.5588,
+        "f1": 0.7037,
+        "roc_auc": 0.9728,
+        "confusion": {
+          "tn": 1930,
+          "fp": 2,
+          "fn": 30,
+          "tp": 38
+        },
+        "test_samples": 2000,
+        "test_failures": 68
+      }
+    },
+    "mlp_128_64": {
+      "cv_f1_mean": 0.691,
+      "cv_f1_std": 0.0399,
+      "cv_accuracy_mean": 0.9789,
+      "test": {
+        "accuracy": 0.9815,
+        "precision": 0.8298,
+        "recall": 0.5735,
+        "f1": 0.6783,
+        "roc_auc": 0.9713,
+        "confusion": {
+          "tn": 1924,
+          "fp": 8,
+          "fn": 29,
+          "tp": 39
+        },
+        "test_samples": 2000,
+        "test_failures": 68
+      }
+    }
+  },
+  "selected_model": "hist_gradient_boosting",
+  "selected_test_metrics": {
+    "accuracy": 0.9935,
+    "precision": 0.9661,
+    "recall": 0.8382,
+    "f1": 0.8976,
+    "roc_auc": 0.975,
+    "confusion": {
+      "tn": 1930,
+      "fp": 2,
+      "fn": 11,
+      "tp": 57
+    },
+    "test_samples": 2000,
+    "test_failures": 68
+  },
+  "esp32_export": {
+    "trees": 500,
+    "nodes": 30392,
+    "header_bytes": 883001,
+    "flash_estimate_bytes": 397096,
+    "host_traversal_us_per_reading": 17378.6,
+    "note": "500 trees x ~6 comparisons; ESP32 at 240 MHz runs this in well under 1 ms (estimate, not measured on hardware)."
+  }
+}

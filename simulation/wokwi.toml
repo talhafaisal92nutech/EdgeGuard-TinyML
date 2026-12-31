@@ -1,0 +1,6 @@
+# For wokwi-cli / VS Code extension. Needs a compiled firmware binary
+# (PlatformIO/arduino-cli build) and WOKWI_CLI_TOKEN for the CLI.
+[wokwi]
+version = 1
+firmware = 'build/firmware.bin'
+elf = 'build/firmware.elf'

@@ -1,0 +1,41 @@
+Adding SPI flash device
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:4632
+load:0x40078000,len:15612
+ho 0 tail 12 room 4
+load:0x40080400,len:3248
+entry 0x4008059c
+E (1092) esp_core_dump_flash: Incorrect size of core dump image: 0
+
+EdgeGuard TinyML QEMU ESP32 simulation - EG-MT-2026-001
+Model: 500 trees, 30392 nodes (exact heavy model.h)
+temp=25.0C hum=55% vib=0.02g load=0.10 torque=25.5Nm rpm=1515 wear=0min failure=0.0000 inference=784us ok | greenLED=ON redLED=OFF buzzer=OFF | normal, light load
+temp=28.0C hum=55% vib=0.05g load=0.30 torque=36.5Nm rpm=1445 wear=20min failure=0.0000 inference=155us ok | greenLED=ON redLED=OFF buzzer=OFF | normal, medium load
+temp=30.0C hum=60% vib=0.15g load=0.55 torque=50.2Nm rpm=1358 wear=60min failure=0.0000 inference=216us ok | greenLED=ON redLED=OFF buzzer=OFF | warm, load rising
+temp=34.0C hum=62% vib=0.45g load=0.80 torque=64.0Nm rpm=1270 wear=140min failure=0.0000 inference=144us ok | greenLED=ON redLED=OFF buzzer=OFF | hot, vibration, heavy load
+temp=38.0C hum=65% vib=0.90g load=1.00 torque=75.0Nm rpm=1200 wear=240min failure=1.0000 inference=131us ALERT | greenLED=OFF redLED=ON buzzer=ON(2000Hz) | fault: overheated, worn, overloaded
+temp=26.0C hum=52% vib=0.03g load=0.15 torque=28.2Nm rpm=1498 wear=240min failure=0.1578 inference=158us ok | greenLED=ON redLED=OFF buzzer=OFF | load removed again
+temp=25.0C hum=55% vib=0.02g load=0.10 torque=25.5Nm rpm=1515 wear=0min failure=0.0000 inference=163us ok | greenLED=ON redLED=OFF buzzer=OFF | normal, light load
+temp=28.0C hum=55% vib=0.05g load=0.30 torque=36.5Nm rpm=1445 wear=20min failure=0.0000 inference=218us ok | greenLED=ON redLED=OFF buzzer=OFF | normal, medium load
+temp=30.0C hum=60% vib=0.15g load=0.55 torque=50.2Nm rpm=1358 wear=60min failure=0.0000 inference=161us ok | greenLED=ON redLED=OFF buzzer=OFF | warm, load rising
+temp=34.0C hum=62% vib=0.45g load=0.80 torque=64.0Nm rpm=1270 wear=140min failure=0.0000 inference=151us ok | greenLED=ON redLED=OFF buzzer=OFF | hot, vibration, heavy load
+temp=38.0C hum=65% vib=0.90g load=1.00 torque=75.0Nm rpm=1200 wear=240min failure=1.0000 inference=95us ALERT | greenLED=OFF redLED=ON buzzer=ON(2000Hz) | fault: overheated, worn, overloaded
+temp=26.0C hum=52% vib=0.03g load=0.15 torque=28.2Nm rpm=1498 wear=240min failure=0.1578 inference=151us ok | greenLED=ON redLED=OFF buzzer=OFF | load removed again
+temp=25.0C hum=55% vib=0.02g load=0.10 torque=25.5Nm rpm=1515 wear=0min failure=0.0000 inference=173us ok | greenLED=ON redLED=OFF buzzer=OFF | normal, light load
+temp=28.0C hum=55% vib=0.05g load=0.30 torque=36.5Nm rpm=1445 wear=20min failure=0.0000 inference=168us ok | greenLED=ON redLED=OFF buzzer=OFF | normal, medium load
+temp=30.0C hum=60% vib=0.15g load=0.55 torque=50.2Nm rpm=1358 wear=60min failure=0.0000 inference=162us ok | greenLED=ON redLED=OFF buzzer=OFF | warm, load rising
+temp=34.0C hum=62% vib=0.45g load=0.80 torque=64.0Nm rpm=1270 wear=140min failure=0.0000 inference=154us ok | greenLED=ON redLED=OFF buzzer=OFF | hot, vibration, heavy load
+temp=38.0C hum=65% vib=0.90g load=1.00 torque=75.0Nm rpm=1200 wear=240min failure=1.0000 inference=95us ALERT | greenLED=OFF redLED=ON buzzer=ON(2000Hz) | fault: overheated, worn, overloaded
+temp=26.0C hum=52% vib=0.03g load=0.15 torque=28.2Nm rpm=1498 wear=240min failure=0.1578 inference=150us ok | greenLED=ON redLED=OFF buzzer=OFF | load removed again
+temp=25.0C hum=55% vib=0.02g load=0.10 torque=25.5Nm rpm=1515 wear=0min failure=0.0000 inference=200us ok | greenLED=ON redLED=OFF buzzer=OFF | normal, light load
+temp=28.0C hum=55% vib=0.05g load=0.30 torque=36.5Nm rpm=1445 wear=20min failure=0.0000 inference=161us ok | greenLED=ON redLED=OFF buzzer=OFF | normal, medium load
+temp=30.0C hum=60% vib=0.15g load=0.55 torque=50.2Nm rpm=1358 wear=60min failure=0.0000 inference=185us ok | greenLED=ON redLED=OFF buzzer=OFF | warm, load rising
+temp=34.0C hum=62% vib=0.45g load=0.80 torque=64.0Nm rpm=1270 wear=140min failure=0.0000 inference=154us ok | greenLED=ON redLED=OFF buzzer=OFF | hot, vibration, heavy load
+temp=38.0C hum=65% vib=0.90g load=1.00 torque=75.0Nm rpm=1200 wear=240min failure=1.0000 inference=96us ALERT | greenLED=OFF redLED=ON buzzer=ON(2000Hz) | fault: overheated, worn, overloaded
+temp=26.0C hum=52% vib=0.03g load=0.15 torque=28.2Nm rpm=1498 wear=240min failure=0.1578 inference=155us ok | greenLED=ON redLED=OFF buzzer=OFF | load removed again
+qemu-system-xtensa: terminating on signal 15 from pid 23488 (timeout)
